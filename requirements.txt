@@ -1,0 +1,11 @@
+# GPU Training Requirements
+# Install PyTorch with CUDA from: https://pytorch.org/get-started/locally/
+# Example: pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+
+torch>=2.0
+torchvision>=0.15
+numpy
+matplotlib
+pillow
+tqdm
+tensorboard
